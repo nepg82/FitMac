@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-01T22:02:21.261Z",
-  "lastModified": 1796162541261,
+  "exportedAt": "2026-12-02T11:16:03.528Z",
+  "lastModified": 1796210163528,
   "foodItems": [
     {
       "id": "00b91093-86d2-4025-9813-1591a6b34611",
@@ -5152,6 +5152,50 @@
         }
       ],
       "createdAt": 1796162541261
+    },
+    {
+      "id": "4830b1a5-796a-44b5-a042-662734650223",
+      "name": "daily workout",
+      "date": "2026-12-02",
+      "location": "Armory",
+      "exercises": [
+        {
+          "exercise": "Leg press",
+          "sets": "3",
+          "reps": "10",
+          "weight": "30",
+          "notes": ""
+        },
+        {
+          "exercise": "Deadlift",
+          "sets": "3",
+          "reps": "10",
+          "weight": "50",
+          "notes": ""
+        },
+        {
+          "exercise": "Lunges",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Squats",
+          "sets": "3",
+          "reps": "10",
+          "weight": "40",
+          "notes": ""
+        },
+        {
+          "exercise": "Treadmill (t/s/i)",
+          "sets": "10",
+          "reps": "3",
+          "weight": "6",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1796210163528
     }
   ],
   "settings": {
