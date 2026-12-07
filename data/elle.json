@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-02T11:16:08.547Z",
-  "lastModified": 1796210168547,
+  "exportedAt": "2026-12-07T10:32:05.798Z",
+  "lastModified": 1796639525798,
   "foodItems": [
     {
       "id": "0361724d-6bbd-4266-84c3-2354c2fb215d",
@@ -4716,6 +4716,50 @@
         }
       ],
       "createdAt": 1796210168547
+    },
+    {
+      "id": "87c3c2c3-9e79-4d51-ad13-844354aaa950",
+      "name": "daily workout",
+      "date": "2026-12-07",
+      "location": "home",
+      "exercises": [
+        {
+          "exercise": "HIIT jumps",
+          "sets": "5",
+          "reps": "",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "HIIT pushups",
+          "sets": "5",
+          "reps": "",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "HIIT squats",
+          "sets": "5",
+          "reps": "",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "HIIT Russian Twist",
+          "sets": "5",
+          "reps": "",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "HIIT kettlebell swings",
+          "sets": "5",
+          "reps": "",
+          "weight": "15",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1796639525797
     }
   ],
   "settings": {
