@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-07T10:32:05.798Z",
-  "lastModified": 1796639525798,
+  "exportedAt": "2026-12-08T11:29:41.141Z",
+  "lastModified": 1796729381141,
   "foodItems": [
     {
       "id": "0361724d-6bbd-4266-84c3-2354c2fb215d",
@@ -4760,6 +4760,57 @@
         }
       ],
       "createdAt": 1796639525797
+    },
+    {
+      "id": "76174db0-ef02-4aa6-a5de-9e5d80034f02",
+      "name": "daily workout",
+      "date": "2026-12-08",
+      "location": "Armory",
+      "exercises": [
+        {
+          "exercise": "single cable back row",
+          "sets": "3",
+          "reps": "10",
+          "weight": "90",
+          "notes": ""
+        },
+        {
+          "exercise": "Lat pulldown",
+          "sets": "3",
+          "reps": "10",
+          "weight": "90",
+          "notes": ""
+        },
+        {
+          "exercise": "Lat row",
+          "sets": "3",
+          "reps": "10",
+          "weight": "120",
+          "notes": ""
+        },
+        {
+          "exercise": "Dumbell Rows",
+          "sets": "3",
+          "reps": "10",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "Romanian Dead Lift",
+          "sets": "3",
+          "reps": "8",
+          "weight": "50",
+          "notes": ""
+        },
+        {
+          "exercise": "Treadmill (t/s/i)",
+          "sets": "20",
+          "reps": "3",
+          "weight": "6",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1796729381141
     }
   ],
   "settings": {
