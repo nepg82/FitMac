@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-08T11:29:38.804Z",
-  "lastModified": 1796729378804,
+  "exportedAt": "2026-12-09T10:46:57.577Z",
+  "lastModified": 1796813217576,
   "foodItems": [
     {
       "id": "00b91093-86d2-4025-9813-1591a6b34611",
@@ -5291,6 +5291,57 @@
         }
       ],
       "createdAt": 1796729378804
+    },
+    {
+      "id": "10c49991-5a2d-498c-a8ad-b35ab2a3c985",
+      "name": "daily workout",
+      "date": "2026-12-09",
+      "location": "home",
+      "exercises": [
+        {
+          "exercise": "Bird dogs",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Dead bugs",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Reverse crunches",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Glute bridges",
+          "sets": "3",
+          "reps": "15",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Russian Twists",
+          "sets": "3",
+          "reps": "10",
+          "weight": "25",
+          "notes": ""
+        },
+        {
+          "exercise": "Side leg raises",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1796813217576
     }
   ],
   "settings": {
