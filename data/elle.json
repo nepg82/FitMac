@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-09T10:47:00.416Z",
-  "lastModified": 1796813220416,
+  "exportedAt": "2026-12-10T21:43:00.945Z",
+  "lastModified": 1796938980945,
   "foodItems": [
     {
       "id": "0361724d-6bbd-4266-84c3-2354c2fb215d",
@@ -4862,6 +4862,36 @@
         }
       ],
       "createdAt": 1796813220416
+    },
+    {
+      "id": "c60a16f0-4074-47d2-86b7-739c45892c33",
+      "name": "daily workout",
+      "date": "2026-12-10",
+      "location": "home",
+      "exercises": [
+        {
+          "exercise": "Bench press",
+          "sets": "3",
+          "reps": "10",
+          "weight": "60",
+          "notes": ""
+        },
+        {
+          "exercise": "Squats",
+          "sets": "4",
+          "reps": "15",
+          "weight": "25",
+          "notes": ""
+        },
+        {
+          "exercise": "Lunges",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1796938980945
     }
   ],
   "settings": {
