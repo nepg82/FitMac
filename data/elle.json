@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-10T21:43:00.945Z",
-  "lastModified": 1796938980945,
+  "exportedAt": "2026-12-15T11:01:14.314Z",
+  "lastModified": 1797332474314,
   "foodItems": [
     {
       "id": "0361724d-6bbd-4266-84c3-2354c2fb215d",
@@ -4892,6 +4892,50 @@
         }
       ],
       "createdAt": 1796938980945
+    },
+    {
+      "id": "17dacf6c-ee94-46ca-b7f9-f905f8158c29",
+      "name": "daily workout",
+      "date": "2026-12-15",
+      "location": "home",
+      "exercises": [
+        {
+          "exercise": "Bicep curl",
+          "sets": "3",
+          "reps": "10",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "Bicep hammers",
+          "sets": "3",
+          "reps": "10",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "Tricep extension",
+          "sets": "3",
+          "reps": "10",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "Overhead dumbell tricep extension",
+          "sets": "3",
+          "reps": "10",
+          "weight": "15",
+          "notes": ""
+        },
+        {
+          "exercise": "Bench press",
+          "sets": "3",
+          "reps": "10",
+          "weight": "60",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1797332474314
     }
   ],
   "settings": {
