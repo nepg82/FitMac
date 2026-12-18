@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-16T11:25:32.171Z",
-  "lastModified": 1797420332171,
+  "exportedAt": "2026-12-18T11:25:48.306Z",
+  "lastModified": 1797593148306,
   "foodItems": [
     {
       "id": "00b91093-86d2-4025-9813-1591a6b34611",
@@ -5453,6 +5453,71 @@
         }
       ],
       "createdAt": 1797420332171
+    },
+    {
+      "id": "76718d10-a872-4431-a18d-af5266d84a49",
+      "name": "daily workout",
+      "date": "2026-12-18",
+      "location": "Armory",
+      "exercises": [
+        {
+          "exercise": "Bench press",
+          "sets": "3",
+          "reps": "10",
+          "weight": "50",
+          "notes": ""
+        },
+        {
+          "exercise": "Lat pulldown",
+          "sets": "3",
+          "reps": "10",
+          "weight": "105",
+          "notes": ""
+        },
+        {
+          "exercise": "Lat row",
+          "sets": "3",
+          "reps": "10",
+          "weight": "180",
+          "notes": ""
+        },
+        {
+          "exercise": "Cable row",
+          "sets": "3",
+          "reps": "10",
+          "weight": "75",
+          "notes": ""
+        },
+        {
+          "exercise": "Reverse crunches",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Bird dogs",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Dumbell Rows",
+          "sets": "3",
+          "reps": "10",
+          "weight": "25",
+          "notes": ""
+        },
+        {
+          "exercise": "Glute bridges",
+          "sets": "3",
+          "reps": "15",
+          "weight": "",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1797593148306
     }
   ],
   "settings": {
