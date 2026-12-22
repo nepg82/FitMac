@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-21T11:29:02.316Z",
-  "lastModified": 1797852542316,
+  "exportedAt": "2026-12-22T11:28:16.496Z",
+  "lastModified": 1797938896496,
   "foodItems": [
     {
       "id": "00b91093-86d2-4025-9813-1591a6b34611",
@@ -5562,6 +5562,57 @@
         }
       ],
       "createdAt": 1797852542316
+    },
+    {
+      "id": "ef20cf5f-7445-4502-9a38-09981218c5af",
+      "name": "daily workout",
+      "date": "2026-12-22",
+      "location": "Armory",
+      "exercises": [
+        {
+          "exercise": "Bench press",
+          "sets": "3",
+          "reps": "10",
+          "weight": "50",
+          "notes": ""
+        },
+        {
+          "exercise": "Cable fly",
+          "sets": "3",
+          "reps": "10",
+          "weight": "60",
+          "notes": ""
+        },
+        {
+          "exercise": "Incline press",
+          "sets": "3",
+          "reps": "10",
+          "weight": "30",
+          "notes": ""
+        },
+        {
+          "exercise": "Tricep extension",
+          "sets": "3",
+          "reps": "10",
+          "weight": "25",
+          "notes": ""
+        },
+        {
+          "exercise": "Tricep extension - cable",
+          "sets": "3",
+          "reps": "10",
+          "weight": "90",
+          "notes": ""
+        },
+        {
+          "exercise": "Treadmill (t/s/i)",
+          "sets": "10",
+          "reps": "3",
+          "weight": "6",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1797938896496
     }
   ],
   "settings": {
