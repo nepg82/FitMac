@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-22T11:28:19.263Z",
-  "lastModified": 1797938899263,
+  "exportedAt": "2026-12-23T10:41:03.911Z",
+  "lastModified": 1798022463911,
   "foodItems": [
     {
       "id": "0361724d-6bbd-4266-84c3-2354c2fb215d",
@@ -5133,6 +5133,64 @@
         }
       ],
       "createdAt": 1797938899263
+    },
+    {
+      "id": "65803908-6ccc-4723-8250-6bfc9bf3c411",
+      "name": "daily workout",
+      "date": "2026-12-23",
+      "location": "Armory",
+      "exercises": [
+        {
+          "exercise": "Flutter kicks",
+          "sets": "3",
+          "reps": "20",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Crisscross kicks",
+          "sets": "3",
+          "reps": "20",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Reverse crunches",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Dead bugs",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Bird dogs",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Planks",
+          "sets": "3",
+          "reps": "",
+          "weight": "",
+          "notes": ""
+        },
+        {
+          "exercise": "Glute bridges",
+          "sets": "3",
+          "reps": "15",
+          "weight": "",
+          "notes": ""
+        }
+      ],
+      "createdAt": 1798022463911
     }
   ],
   "settings": {
